@@ -1,0 +1,32 @@
+{
+    "name": "env-php/env-loader",
+    "description": "Single-file PHP environment variable loader with zero dependencies",
+    "type": "library",
+    "keywords": ["env", "environment", "variables", "config", "dotenv"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Env PHP Team",
+            "email": "info@env-php.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "files": ["Env.php"]
+    },
+    "autoload-dev": {
+        "files": ["Env.php"]
+    },
+    "scripts": {
+        "test": "php test_cli.php",
+        "test:complete": "php test_complete.php",
+        "test:security": "php security_test.php"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
