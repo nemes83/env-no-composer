@@ -33,6 +33,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - PHP 8.0+ compatibility
 - Static class design for easy integration
 - Memory efficient parsing
-- No external dependencies
 - Production-ready error handling
 - Comprehensive test coverage
+
